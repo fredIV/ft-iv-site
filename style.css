@@ -84,3 +84,6 @@ dialog button:hover{color:#ff6a5f}
 .row{display:block;margin:0}.row.n1{margin:0}figure,.row.n1 figure{margin:0 0 12px;max-width:none}.gallery{padding-inline:0}.more a{grid-template-columns:96px minmax(0,1fr)}.more p{display:none}footer>a{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .next[href='march.html'] img{object-position:50% 38%}
+
+@media(min-width:701px){.port .tiles .w7 .pic{aspect-ratio:3/2;position:static}.port .tiles .w5 .pic{aspect-ratio:auto;flex:1}}
+@media(max-width:700px){.port .tiles .w7 .pic{aspect-ratio:3/2}}
